@@ -81,7 +81,7 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 #note .card{justify-content:flex-start;align-items:stretch}#text{font-size:.82rem;padding:22px 26px}#text::after{content:"\2588"}
 .ring{position:relative;width:min(76vw,480px);height:380px}
 .ring span{position:absolute;font-size:.85rem}.ring>img{position:absolute;left:50%;top:55px;width:200px;height:200px;margin-left:-100px;border-radius:50%;object-fit:cover;background:#ccc}
-.ring .cake{position:absolute;left:calc(50% - 135px);top:185px;width:90px}.ring .hat{position:absolute;left:calc(50% + 35px);top:5px;right:auto;width:75px;transform:rotate(20deg)}
+.ring .cake{position:absolute;left:calc(50% - 125px);top:215px;width:55px}.ring .hat{position:absolute;left:calc(50% + 35px);top:5px;right:auto;width:75px;transform:rotate(20deg)}
 .ring b{position:absolute;bottom:12px;left:0;right:0;font-size:.8rem}
 @media(max-width:600px){.book{min-height:470px}.book img{width:40%!important;height:22%!important}.book img:nth-of-type(odd){left:5%!important}.book img:nth-of-type(even){left:53%!important}.book img:nth-of-type(-n+2){top:16%!important}.book img:nth-of-type(n+3){top:40%!important}.book img:nth-of-type(n+5){top:64%!important}.book p{left:auto;right:12px}}
 #home{padding-top:70px}
@@ -104,7 +104,7 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 
 <section class="scr" id="wish">
   <div class="win">
-    <div class="conf">🎊🎀✨🎀🎉</div><div class="ask"><svg class="cake" viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#ff9f1c" d="M15 2h2v3h-2z"/><path fill="#c4182a" d="M15 5h2v6h-2z"/><path fill="#f7e3c4" d="M9 11h14v6H9zM6 17h20v6H6zM3 23h26v6H3z"/><path fill="#b5653a" d="M9 15h14v2H9zM6 21h20v2H6zM3 27h26v2H3z"/><path fill="#c4182a" d="M11 11h2v2h-2zM19 11h2v2h-2z"/><path fill="#999" d="M1 29h30v2H1z"/></svg><p id="q">Bkoo, will you love me?</p></div><br>
+    <div class="conf">💕🌹✨🌹💕</div><div class="ask"><svg class="cake" viewBox="0 0 11 10" shape-rendering="crispEdges"><path fill="#d6336c" d="M1 0h3v1h1v1h1V1h1V0h3v1h1v4h-1v1H9v1H8v1H7v1H6v1H5V9H4V8H3V7H2V6H1V5H0V1h1z"/><path fill="#ffb3c8" d="M2 2h2v1H3v1H2z"/></svg><p id="q">Bkoo, will you love me?</p></div><br>
     <div class="row">
       <button class="btn" id="yes" onclick="load()">Yes</button>
       <button class="btn" id="no" onclick="no()">No</button>
@@ -130,12 +130,12 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 </section>
 
 <section class="scr sky" id="songs">
-  <div class="card"><div class="close"><button onclick="show('home')" aria-label="minimise">_</button><button onclick="show('home')" aria-label="close">×</button></div><div class="lay"><div class="list"><h2>Songs for you!</h2><small>for you · from Liam · 5 songs</small><div id="list" style="margin-top:10px"></div></div><div class="disc" id="disc"></div></div>
+  <div class="card"><div class="close"><button onclick="show('home')" aria-label="minimise">_</button><button onclick="show('home')" aria-label="close">×</button></div><div class="lay"><div class="list"><h2>Songs for you!</h2><small>for you · from YAYa · 2 songs</small><div id="list" style="margin-top:10px"></div></div><div class="disc" id="disc"></div></div>
   <audio id="audio"></audio></div>
 </section>
 
 <section class="scr sky" id="book">
-  <div class="card"><div class="close"><button onclick="show('home')" aria-label="minimise">_</button><button onclick="show('home')" aria-label="close">×</button></div><div class="book" id="pics"><h2>Bkoo's<br>Birthday<b>Book</b></h2><p>here's to every<br>year of you</p></div></div>
+  <div class="card"><div class="close"><button onclick="show('home')" aria-label="minimise">_</button><button onclick="show('home')" aria-label="close">×</button></div><div class="book" id="pics"><h2>Bkoo's<br>Love<b>Book</b></h2><p>here's to all our<br>years together</p></div></div>
 </section>
 
 <section class="scr sky" id="note">
@@ -143,12 +143,12 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 </section>
 
 <section class="scr sky" id="mystery">
-  <div class="card"><div class="close"><button onclick="show('home')" aria-label="minimise">_</button><button onclick="show('home')" aria-label="close">×</button></div><div class="ring"><img src="photo1.jpg" alt=""><svg class="hat" viewBox="0 0 20 26" shape-rendering="crispEdges"><path fill="#fff3b0" d="M8 0h4v4H8z"/><path fill="#f0c62c" d="M8 4h4v4h2v5h2v5h2v5H2v-5h2v-5h2V8h2z"/><path fill="#c4182a" d="M1 23h18v3H1z"/><path fill="#b98a10" d="M9 9h1v1H9zM12 13h1v1h-1zM7 15h1v1H7zM10 19h1v1h-1zM14 20h1v1h-1zM5 20h1v1H5z"/></svg><svg class="cake" viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#ff9f1c" d="M15 2h2v3h-2z"/><path fill="#c4182a" d="M15 5h2v6h-2z"/><path fill="#f7e3c4" d="M9 11h14v6H9zM6 17h20v6H6zM3 23h26v6H3z"/><path fill="#b5653a" d="M9 15h14v2H9zM6 21h20v2H6zM3 27h26v2H3z"/><path fill="#c4182a" d="M11 11h2v2h-2zM19 11h2v2h-2z"/><path fill="#999" d="M1 29h30v2H1z"/></svg><span style="left:18%;top:8%">kind</span><span style="left:9%;top:25%">funny</span><span style="left:4%;top:43%">brave</span><span style="left:3%;top:59%">gorgeous</span><span style="left:77%;top:8%">sweet</span><span style="left:76%;top:25%">sunny</span><span style="left:77%;top:42%">magic</span><span style="left:76%;top:59%">mine</span><span style="left:28%;top:0%;color:#d93a3a;font-size:1.3rem">★</span><span style="left:68%;top:0%;color:#f29a2e;font-size:1.3rem">★</span><span style="left:18%;top:19%;color:#3f72c9;font-size:1.3rem">★</span><span style="left:31%;top:36%;color:#3e9a5a;font-size:1.3rem">★</span><span style="left:72%;top:58%;color:#b45cb8;font-size:1.3rem">★</span><span style="left:27%;top:75%;color:#e8c832;font-size:1.3rem">★</span><span style="left:66%;top:80%;color:#3f72c9;font-size:1.3rem">★</span><span style="left:70%;top:85%;color:#d93a3a;font-size:1.3rem">★</span><b>make a wish, it's already coming true</b></div></div>
+  <div class="card"><div class="close"><button onclick="show('home')" aria-label="minimise">_</button><button onclick="show('home')" aria-label="close">×</button></div><div class="ring"><img src="photo1.jpg" alt=""><svg class="cake" viewBox="0 0 11 10" shape-rendering="crispEdges"><path fill="#d6336c" d="M1 0h3v1h1v1h1V1h1V0h3v1h1v4h-1v1H9v1H8v1H7v1H6v1H5V9H4V8H3V7H2V6H1V5H0V1h1z"/><path fill="#ffb3c8" d="M2 2h2v1H3v1H2z"/></svg><span style="left:18%;top:8%">kind</span><span style="left:9%;top:25%">funny</span><span style="left:4%;top:43%">brave</span><span style="left:3%;top:59%">gorgeous</span><span style="left:77%;top:8%">sweet</span><span style="left:76%;top:25%">sunny</span><span style="left:77%;top:42%">magic</span><span style="left:76%;top:59%">mine</span><span style="left:28%;top:0%;color:#d93a3a;font-size:1.3rem">★</span><span style="left:68%;top:0%;color:#f29a2e;font-size:1.3rem">★</span><span style="left:18%;top:19%;color:#3f72c9;font-size:1.3rem">★</span><span style="left:31%;top:36%;color:#3e9a5a;font-size:1.3rem">★</span><span style="left:72%;top:58%;color:#b45cb8;font-size:1.3rem">★</span><span style="left:27%;top:75%;color:#e8c832;font-size:1.3rem">★</span><span style="left:66%;top:80%;color:#3f72c9;font-size:1.3rem">★</span><span style="left:70%;top:85%;color:#d93a3a;font-size:1.3rem">★</span><b>you are my wish that came true</b></div></div>
 </section>
 
 <div id="extra">
   <div id="panel">
-    <button class="voice" onclick="voice()">▶ <span><b>Press play, a birthday message</b><br><i>tap to listen</i></span></button><div class="bq"><b>Your bouquet</b><br><small>FROM LIAM</small><p style="font-size:5rem">💐</p></div>
+    <button class="voice" onclick="voice()">▶ <span><b>Press play, a message for you</b><br><i>tap to listen</i></span></button><div class="bq"><b>Your bouquet</b><br><small>FROM YAYa</small><p style="font-size:5rem">💐</p></div>
     <b>Memory map</b><div id="map"></div><small>Mettu · Ilu Abba Bor · Oromia · Ethiopia</small>
   </div>
   <button id="heart" aria-label="more">♥</button><button id="more" onclick="$('heart').click()">There's more here</button>
@@ -162,15 +162,15 @@ const LETTER = `to my favourite person,
 
 Bkoo I love U
 
-Another year of you, and I still can't believe I get to celebrate it with you. Make a wish, blow out the candles, and know that every wish of mine already came true the day I met you.
+All these years with you, and I still can't believe I get to call you mine. This is not for a special day. I made it only to tell you how much I love you.
 
 Open every file, play our song and listen to my voice. All of it is yours.
 
-Happy birthday, my love.
+I love you, my love.
 Forever yours,
-Liam`;
+YAYa`;
 // [title, artist, your mp3 file]
-const SONGS = [["Ed Sheeran - Thinking Out Loud","on YouTube","song1.mp3"],["Happy Birthday","Stevie Wonder","song2.mp3"],["Birthday","Katy Perry","song3.mp3"],["Happy Birthday Song","I-Wish-You","song4.mp3"]];
+const SONGS = [["Ed Sheeran - Thinking Out Loud","our song","song1.mp3"],["Ed Sheeran - Perfect","for you","song2.mp3"]];
 const VOICE = "voice.mp3";
 const PHOTOS = ["photo1.jpg","photo2.jpg","photo3.jpg","photo4.jpg","photo5.jpg","photo6.jpg"];
 // Memory map: [title, place, photo, latitude, longitude]
@@ -237,7 +237,7 @@ const cloud=(x,y,c)=>`<path fill="${c}" d="M${x} ${y}h20v-10h35v10h20v14H${x}z"/
 const scene=`<svg class="scene" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice">${cloud(20,30,"#fff")}${cloud(150,22,"#f6c4dc")}${cloud(290,40,"#fff")}<path fill="#a9b4d8" d="M0 215L90 150L170 215L260 160L400 225V240H0z"/><path fill="#a5d67a" d="M0 225h400v75H0z"/>${tree(28,140,"#3e8a4a")}${tree(70,165,"#2f7f7a")}${tree(110,135,"#a877b5")}${tree(300,170,"#2f7f7a")}${tree(345,125,"#b985c4")}${tree(385,160,"#3e8a4a")}</svg>`;
 document.querySelectorAll(".sky").forEach(e=>{
   e.insertAdjacentHTML("afterbegin",scene);
-  ["10%","85%"].forEach((x,i)=>e.insertAdjacentHTML("beforeend",`<span class="bal" style="left:${x};animation-delay:${i*5}s">🎈</span>`));
+  ["10%","85%"].forEach((x,i)=>e.insertAdjacentHTML("beforeend",`<span class="bal" style="left:${x};animation-delay:${i*5}s">💗</span>`));
 });
 // icons
 const ICONS={
@@ -275,8 +275,7 @@ function chip(){
 let cur=0;
 function mark(n){document.querySelectorAll(".song").forEach((b,i)=>b.classList.toggle("act",i===n))}
 function playSong(n){
-  cur=(n+SONGS.length+1)%(SONGS.length+1); mark(cur);
-  if(cur===SONGS.length){$("audio").pause();$("now").textContent="Happy Birthday (8-bit)";chip();return}
+  cur=(n+SONGS.length)%SONGS.length; mark(cur);
   const [t,,src]=SONGS[cur]; $("now").textContent=t.slice(0,25)+"…";
   $("audio").src=src; $("audio").play().catch(()=>{$("now").textContent="Missing file: "+src});
 }
@@ -288,8 +287,6 @@ SONGS.forEach(([t,a],n)=>{
   const b=document.createElement("button"); b.className="song"; b.textContent=(n+1)+"  "+t;
   const m=document.createElement("small"); m.textContent=a; b.append(m); b.onclick=()=>playSong(n); $("list").append(b);
 });
-const eight=document.createElement("button"); eight.className="song"; eight.textContent="5  Happy Birthday (8-bit)";
-eight.onclick=()=>playSong(SONGS.length); $("list").append(eight);
 [[4,6,15,49],[23,2,18,32],[44,11,13,24],[61,9,11,35],[25,43,19,36],[47,45,13,39]].forEach(([x,y,w,h],n)=>{
   const i=new Image();i.src=PHOTOS[n];i.alt="";i.style.cssText=`left:${x}%;top:${y}%;width:${w}%;height:${h}%;transform:rotate(${n%2?2:-3}deg)`;$("pics").append(i)});
 
